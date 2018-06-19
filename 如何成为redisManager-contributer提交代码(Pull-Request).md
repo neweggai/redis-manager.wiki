@@ -1,0 +1,24 @@
+GitHub上如何进行PR(Pull Request)操作，将自己的代码提交到社区项目中
+
+1.fork redis-manager 项目为个人Repository。
+
+2.git clone 到本地，修改代码后，并提交，此时的代码是提交到个人的Repository。
+
+3.点击 New pull request。
+
+
+4.当你 New pull request 时，你的 Repository 的版本很大概率上已经不是最新的版本了（社区中的redis-manager会不定期commit），所以在 pull request 前，你需要先进行 merge。社区中的修改和您的修改可能会有冲突，如上图所示，github 提示说，不能自动合并，但是您可以继续 new pull request，因为可以手动修改冲突。
+
+
+New pull request 需要您填写标题已经您此次pull request 的详细描述，填写后，点击 Create pull request。
+
+
+5.之后，页面会跳转到社区 redis-manager 的 Pull Requests 页面，在此页面您可以对您的 pull request 中的冲突进行解决。点击 Resolve conflicts。
+
+
+6.点击后，页面左侧会出现pull request 冲突列表，在右侧修改每个文件的冲突。
+
+
+7.修改结束后，点击 Mark as resolved， 然后点击 Commit merge，完成。
+
+
