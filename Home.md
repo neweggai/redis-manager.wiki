@@ -8,7 +8,7 @@
 4. [如何管理节点](https://github.com/ngbdf/redis-manager/wiki/如何管理节点)
 5. [如何查看监控](https://github.com/ngbdf/redis-manager/wiki/如何查看监控)
 6. [query功能介绍](https://github.com/ngbdf/redis-manager/wiki/query功能介绍)
-
+7. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
 ## 二、产品设计
 > 设计文档主要介绍 redisMangaer 架构设计、框架设计
 
