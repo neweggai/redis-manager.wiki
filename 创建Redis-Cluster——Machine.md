@@ -3,9 +3,7 @@
 > 2. 在安装前需要将 redis-manager/conf/public/shell/redis_install.sh 文件转换为 unix 格式，执行 `vim redis-manager/conf/public/shell/redis_install.sh;` `set ff=unix` `:wq`；  
 > 3. 检查一下集群所在节点的机器端口是不是互通的
 
-
-
-## 1. 进入 cluster create 界面
+## 1. 进入 Cluster Create 界面
 > 选择第一个，机器安装
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab71d5eb0ba74?w=1920&h=938&f=png&s=24508)
@@ -26,7 +24,7 @@
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab7abc6ee7b64?w=1920&h=938&f=png&s=66016)
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab88767d457ff?w=1920&h=938&f=png&s=92059)
-## 3.进入 cluster Manager 页面进行管理
+## 3.进入 Cluster Manage 页面进行管理
 创建成功后跳转到首页，此时集群并没有分配Slots，所以集群的状态为 <font color="#ff6c60">fail</font>，点击 Manager 按钮跳转到集群管理页面
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab8eafe8a3740?w=1920&h=938&f=png&s=66876)
