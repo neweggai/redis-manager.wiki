@@ -4,7 +4,7 @@
 1. [如何启动项目](https://github.com/ngbdf/redis-manager/wiki/如何启动项目)
 2. [创建集群(Machine安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Machine安装))
 3. [创建集群(Docker安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Docker安装))
-4. [如何管理或监控一个已存在的集群](https://github.com/ngbdf/redis-manager/wiki/如何管理或监控一个已存在的集群)
+4. [接入已经存在的集群](https://github.com/ngbdf/redis-manager/wiki/接入已经存在的集群)
 5. [集群管理与节点管理](https://github.com/ngbdf/redis-manager/wiki/集群管理与节点管理)
 6. [如何查看监控](https://github.com/ngbdf/redis-manager/wiki/如何查看监控)
 7. [query功能介绍](https://github.com/ngbdf/redis-manager/wiki/query功能介绍)
