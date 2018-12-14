@@ -2,7 +2,7 @@
 > 用户手册主要介绍如何使用 Redis Manager
 
 1. [如何启动项目](https://github.com/ngbdf/redis-manager/wiki/如何启动项目)
-2. [如何创建集群](https://github.com/ngbdf/redis-manager/wiki/如何创建集群)
+2. 创建 Redis Cluster —— 机器安装](https://github.com/ngbdf/redis-manager/wiki/创建 Redis Cluster —— 机器安装)
 3. [如何管理或监控一个已存在的集群](https://github.com/ngbdf/redis-manager/wiki/如何管理或监控一个已存在的集群)
 4. [如何管理集群](https://github.com/ngbdf/redis-manager/wiki/如何管理集群)
 5. [如何管理节点](https://github.com/ngbdf/redis-manager/wiki/如何管理节点)
