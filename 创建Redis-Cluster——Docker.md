@@ -4,7 +4,7 @@
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167abe324d9ab2f6?w=438&h=143&f=png&s=13220)
 > 3. 检查一下集群所在节点的机器端口是不是互通的  
 
-## 1. 进入 cluster create 界面
+## 1. 进入 Cluster Create 界面
 > 选择第二个，Docker 安装
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab71d5eb0ba74?w=1920&h=938&f=png&s=24508)
@@ -25,7 +25,7 @@
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167abf20b56c86a7?w=1920&h=938&f=png&s=69244)
 
-## 3.进入 cluster Manager 页面进行管理
+## 3.进入 Cluster Manage 页面进行管理
 创建成功后跳转到首页，此时集群并没有分配Slots，所以集群的状态为 <font color="#ff6c60">fail</font>，点击 Manager 按钮跳转到集群管理页面
 
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167abf33a1b52494?w=1920&h=938&f=png&s=67010)
