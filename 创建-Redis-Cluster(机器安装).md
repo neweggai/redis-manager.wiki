@@ -1,6 +1,6 @@
 > **注意事项**  
 > 1. 进行机器安装时，所使用机器 user 权限最好是 root 权限，否则只能安装在当前机器 user 的个人目录下；
-> 2. 在安装前需要将 redis-manager/conf/public/shell/redis_install.sh 文件转换为 unix 格式，执行 `vim redis-manager/conf/public/shell/redis_install.sh; ` `set ff=unix` `:wq`；  
+> 2. 在安装前需要将 redis-manager/conf/public/shell/redis_install.sh 文件转换为 unix 格式，执行 `vim redis-manager/conf/public/shell/redis_install.sh;` `set ff=unix` `:wq`；  
 > 3. 检查一下集群所在节点的机器端口是不是互通的
 
 
