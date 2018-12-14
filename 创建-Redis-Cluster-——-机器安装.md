@@ -7,6 +7,7 @@
 
 ## 1. 进入 cluster create 界面
 > 选择第一个，机器安装
+
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167ab71d5eb0ba74?w=1920&h=938&f=png&s=24508)
 
 ## 2. 填写安装详情
