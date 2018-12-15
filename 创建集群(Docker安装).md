@@ -3,6 +3,7 @@
 > 2. 更改 application.yml 文件，将下图中 image 后的镜像名换成自己 build 的镜像名：docker.neg/shec/redis-4.0.10:v3
 ![](https://user-gold-cdn.xitu.io/2018/12/14/167abe324d9ab2f6?w=438&h=143&f=png&s=13220)
 > 3. 检查一下集群所在节点的机器端口是不是互通的  
+> 4. 确认 RedisManager 部署机器与 Redis 安装的目标机器 Docker 端口（默认：2375）相通，如果 Docker 端口不是默认端口，请修改 yml 文件，如上图所示：`api.format: http://%s:2375`
 
 ## 1. 进入 Cluster Create 界面
 > 选择第二个，Docker 安装
