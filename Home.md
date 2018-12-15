@@ -7,8 +7,7 @@
 4. [接入已经存在的集群](https://github.com/ngbdf/redis-manager/wiki/接入已经存在的集群)
 5. [集群管理与节点管理](https://github.com/ngbdf/redis-manager/wiki/集群管理与节点管理)
 6. [如何查看监控](https://github.com/ngbdf/redis-manager/wiki/如何查看监控)
-7. [query功能介绍](https://github.com/ngbdf/redis-manager/wiki/query功能介绍)
-8. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
+7. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
 
 ## 二、产品设计
 > 设计文档主要介绍 redisMangaer 架构设计、框架设计
