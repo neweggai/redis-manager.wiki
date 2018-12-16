@@ -7,7 +7,7 @@
 4. [集群管理与节点管理](https://github.com/ngbdf/redis-manager/wiki/集群管理与节点管理)
 5. [创建集群(Machine安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Machine安装))
 6. [创建集群(Docker安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Docker安装))
-6. [Build Redis 安装包](https://github.com/ngbdf/redis-manager/wiki/Build Redis 安装包)
+6. [自定义Redis安装包](https://github.com/ngbdf/redis-manager/wiki/Build Redis 安装包)
 7. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
 
 ## 二、产品设计
