@@ -5,13 +5,13 @@
 以 redis-4.0.10.tar 为例，目录结构如下：
 
 ```
-├── xxx/redis-4.0.10/  redis docker 目录
-      └── Dockerfile    # Dockerfile
-      └── redis-4.0.10/ # redis 相关目录
+├── xxx/redis-4.0.10/       # redis machine 目录
+      └── conf/
             └── redis.conf  # redis 配置文件
+      └── redis/ 
             └── src/        # redis 执行脚本目录
-            └── start.sh    # redis 启动脚本
-      └── redis-4.0.10.tar  # 将 redis 相关目录
+      └── start.sh          # redis 启动脚本
+      └── stop.sh           # redis 停止脚本
 ```
 
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5c8199815412?w=453&h=126&f=png&s=6858)
