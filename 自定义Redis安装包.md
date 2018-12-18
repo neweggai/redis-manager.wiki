@@ -17,13 +17,13 @@
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5c8199815412?w=453&h=126&f=png&s=6858)
 
 **自定义 tar 包**
-1. 根据你所要下载的 redis 版本来新建文件夹，将相关文件夹全部建好
-2. 网上下载你所需要的 redis 版本，进行编译
-2. 拷贝执行脚本：将编译后的 redis 中的脚本拷贝到 `redis-5.0.2/redis/src/` 目录下
+1. 网上下载你所需要的 redis 版本，进行编译
+2. 根据你下载的 redis 版本来新建文件夹，将相关文件夹全部建好
+3. 拷贝执行脚本：将编译后的 redis 中的脚本拷贝到 `redis-5.0.2/redis/src/` 目录下
 
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5d119acc8e30?w=552&h=245&f=png&s=13674)
  
-3. 拷贝 redis.conf：你可以将默认提供的 tar 中的 redis.conf 拷贝到 `redis-5.0.2/conf/` 目录下。当然你也可以从你自己编译的 redis 中拷贝过来，但是你需要修改一下其中几项配置，`vim redis.conf dir` | `{dir}` | `port {port}`，这两个参数由外部传入。此外，由于是 machine 启动，redis 需要后台启动，请修改配置 `daemonize yes`
+3. 拷贝 redis.conf：你可以将默认提供的 tar 中的 redis.conf 拷贝到 `redis-5.0.2/conf/` 目录下。当然你也可以从你自己编译的 redis 中拷贝过来，但是你需要修改一下其中几项配置，`vim redis.conf` | `dir {dir}` | `port {port}`，这两个参数由外部传入。此外，由于是 machine 启动，redis 需要后台启动，请修改配置 `daemonize yes`
 
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5dd647f6599a?w=195&h=82&f=png&s=1910)
 
