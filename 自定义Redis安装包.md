@@ -23,12 +23,12 @@
 
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5d119acc8e30?w=552&h=245&f=png&s=13674)
  
-3. 拷贝 redis.conf：你可以将默认提供的 tar 中的 redis.conf 拷贝到 `redis-5.0.2/conf/` 目录下。当然你也可以从你自己编译的 redis 中拷贝过来，但是你需要修改一下其中几项配置，`vim redis.conf` | `dir {dir}` | `port {port}`，这两个参数由外部传入。此外，由于是 machine 启动，redis 需要后台启动，请修改配置 `daemonize yes`
+4. 拷贝 redis.conf：你可以将默认提供的 tar 中的 redis.conf 拷贝到 `redis-5.0.2/conf/` 目录下。当然你也可以从你自己编译的 redis 中拷贝过来，但是你需要修改一下其中几项配置，`vim redis.conf` | `dir {dir}` | `port {port}`，这两个参数由外部传入。此外，由于是 machine 启动，redis 需要后台启动，请修改配置 `daemonize yes`
 
 ![](https://user-gold-cdn.xitu.io/2018/12/16/167b5dd647f6599a?w=195&h=82&f=png&s=1910)
 
-4. start.sh & stop.sh：从默认 tar 包中拷贝到 `redis-5.0.2/` 目录下。
-5. 执行  `tar -cvf redis-5.0.2.tar redis-5.0.2/`，然后将 tar 包移动到 `redis-manager/conf/public/package/` 目录下，在 application.yml 文件中添加此 tar 包的名字。
+5. start.sh & stop.sh：从默认 tar 包中拷贝到 `redis-5.0.2/` 目录下。
+6. 执行  `tar -cvf redis-5.0.2.tar redis-5.0.2/`，然后将 tar 包移动到 `redis-manager/conf/public/package/` 目录下，在 application.yml 文件中添加此 tar 包的名字。
 
 ## build redis docker 镜像
 > 项目 `redis-manager/conf/public/package/docker/` 目录下有 Docker redis 样例，目录结构如下
