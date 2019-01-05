@@ -3,6 +3,7 @@
 > 2. 在安装前需要将 redis-manager/conf/public/shell/redis_install.sh 文件转换为 unix 格式，执行 `vim redis-manager/conf/public/shell/redis_install.sh;` `set ff=unix` `:wq`；  
 并加入可执行权限 chmod 775  redis-manager/conf/public/shell/redis_install.sh
 > 3. 检查一下集群所在节点的机器端口是不是互通的
+> 4. 检查机器的glibc版本，安装redis3.0.6.tar要保证glibc库的版本不低于glibc-2.14，安装redis4.0.10.tar要保证glibc库的版本不低于glibc-2.17(Centos查看参考命令：rpm -qa | grep glibc)
 
 ## 1. 进入 Cluster Create 界面
 > 选择第一个，机器安装
