@@ -60,7 +60,7 @@ Redis Manager 定位中小型企业 redis 集群的运维和管理。功能上�
 * 优化 TimeRange 选择器
 * command 选项在监控页面移除（暂定）
 * slow log 移动到明显位置
-* slow log 加载性能性能优化
+* slow log 加载性能优化
 
 ## （三）管理模块
 **介绍**
