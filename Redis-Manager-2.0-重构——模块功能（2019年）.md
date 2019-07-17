@@ -30,7 +30,7 @@ Redis Manager 定位中小型企业 redis 集群的运维和管理。功能上�
 # 三、技术选型
 * VUE 2.0
 * Spring Boot 2
-* Jedis 3.1.0 (调研)
+* Jedis 3.0.1
 * Eureka
 * Docker
 
