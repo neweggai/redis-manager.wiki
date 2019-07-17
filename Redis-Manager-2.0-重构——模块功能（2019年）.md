@@ -98,7 +98,7 @@ Redis Manager 定位中小型企业 redis 集群的运维和管理。功能上�
 
 ## （八）工具模块（积木模块）
 * Console 
-* 数据迁移（可参考[唯品会开源](https://github.com/vipshop/redis-migrate-tool)）
+* 数据迁移
 
 # 五、RedisManager 部署
 简化部署方式
