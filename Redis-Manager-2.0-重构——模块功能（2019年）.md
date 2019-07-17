@@ -67,7 +67,7 @@ Redis Manager 定位中小型企业 redis 集群的运维和管理。功能上�
 * 查看节点配置和Info
 
 ## （四）创建模块
-机器创建、Docker 创建、HumpBack  创建
+机器创建、Docker 创建、Kubernetes 创建、HumpBack  创建
 
 * 导入机器集群（机器集群密码统一），指定集群端口范围
 * 简化安装包（Machine & Docker）目录结构，无需用户手动配置或更改
