@@ -1,20 +1,11 @@
 ## Redis Manager 2.x
 
-## Redis Manager 1.x
-### 一、用户手册
-> 用户手册主要介绍如何使用 Redis Manager
-
-1. [如何启动项目](https://github.com/ngbdf/redis-manager/wiki/如何启动项目)
-2. [接入已经存在的集群](https://github.com/ngbdf/redis-manager/wiki/接入已经存在的集群)
-3. [如何查看监控](https://github.com/ngbdf/redis-manager/wiki/如何查看监控)
-4. [集群管理与节点管理](https://github.com/ngbdf/redis-manager/wiki/集群管理与节点管理)
-5. [创建集群(Machine安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Machine安装))
-6. [创建集群(Docker安装)](https://github.com/ngbdf/redis-manager/wiki/创建集群(Docker安装))
-7. [自定义Redis安装包](https://github.com/ngbdf/redis-manager/wiki/自定义Redis安装包)
-8. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
-
-### 二、产品设计
-> 设计文档主要介绍 redisMangaer 架构设计、框架设计
-
-1. [代码结构介绍](https://github.com/ngbdf/redis-manager/wiki/代码结构介绍)
-2. [监控数据的采集](https://github.com/ngbdf/redis-manager/wiki/监控数据的采集)
+[快速启动](https://github.com/ngbdf/redis-manager/wiki/2.x-%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8)
+[导入已存在集群](https://github.com/ngbdf/redis-manager/wiki/2.x-%E5%AF%BC%E5%85%A5%E5%B7%B2%E5%AD%98%E5%9C%A8%E7%9A%84%E9%9B%86%E7%BE%A4)
+[集群监控](https://github.com/ngbdf/redis-manager/wiki/2.x-%E9%9B%86%E7%BE%A4%E7%9B%91%E6%8E%A7)
+[节点管理](https://github.com/ngbdf/redis-manager/wiki/2.x-%E8%8A%82%E7%82%B9%E7%AE%A1%E7%90%86)
+[数据操作](https://github.com/ngbdf/redis-manager/wiki/2.x-%E6%95%B0%E6%8D%AE%E6%93%8D%E4%BD%9C)
+[集群告警](https://github.com/ngbdf/redis-manager/wiki/2.x-%E9%9B%86%E7%BE%A4%E5%91%8A%E8%AD%A6)
+[机器管理](https://github.com/ngbdf/redis-manager/wiki/2.x-%E6%9C%BA%E5%99%A8%E7%AE%A1%E7%90%86)
+[集群安装](https://github.com/ngbdf/redis-manager/wiki/2.x-%E9%9B%86%E7%BE%A4%E5%AE%89%E8%A3%85)
+[组和用户](https://github.com/ngbdf/redis-manager/wiki/2.x-%E7%BB%84%E5%92%8C%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)
