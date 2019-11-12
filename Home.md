@@ -1,4 +1,7 @@
-## 一、用户手册
+## Redis Manager 2.x
+
+## Redis Manager 1.x
+### 一、用户手册
 > 用户手册主要介绍如何使用 Redis Manager
 
 1. [如何启动项目](https://github.com/ngbdf/redis-manager/wiki/如何启动项目)
@@ -10,7 +13,7 @@
 7. [自定义Redis安装包](https://github.com/ngbdf/redis-manager/wiki/自定义Redis安装包)
 8. [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/常见问题汇总)
 
-## 二、产品设计
+### 二、产品设计
 > 设计文档主要介绍 redisMangaer 架构设计、框架设计
 
 1. [代码结构介绍](https://github.com/ngbdf/redis-manager/wiki/代码结构介绍)
