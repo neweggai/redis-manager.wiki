@@ -9,5 +9,5 @@
 [机器管理](https://github.com/ngbdf/redis-manager/wiki/2.x-%E6%9C%BA%E5%99%A8%E7%AE%A1%E7%90%86)  
 [集群安装](https://github.com/ngbdf/redis-manager/wiki/2.x-%E9%9B%86%E7%BE%A4%E5%AE%89%E8%A3%85)  
 [组和用户](https://github.com/ngbdf/redis-manager/wiki/2.x-%E7%BB%84%E5%92%8C%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86)  
-[任务管理](https://github.com/ngbdf/redis-manager/wiki/2.x-%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86)  
+[RCT(数据分析)](https://github.com/ngbdf/redis-manager/wiki/2.x-%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86)  
 [常见问题汇总](https://github.com/ngbdf/redis-manager/wiki/2.x-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%B1%87%E6%80%BB)
